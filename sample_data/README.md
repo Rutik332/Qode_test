@@ -1,51 +1,35 @@
-# Sample Data Directory
+# Sample Data
 
-This directory contains sample output files from the Twitter/X stock market scraper and analysis pipeline.
+This folder contains example files that the scraper creates.
 
-## Expected Files
+## Files you'll see here:
 
-### Data Files
-- `tweets.csv` - Raw scraped tweets from Twitter/X
-- `tweets_cleaned.parquet` - Processed and cleaned tweet data
-- `twitter_cookies_v3.json` - Browser cookies for authentication (not included for privacy)
+- `tweets.csv` - The raw tweets we scraped
+- `tweets_cleaned.parquet` - The cleaned up data
+- `tfidf_top_features.png` - A picture showing important words
 
-### Analysis Results
-- `tfidf_top_features.png` - Visualization of top TF-IDF features
-- `analysis_results.json` - Summary statistics and analysis results
+## What each file contains:
 
-## File Descriptions
+**tweets.csv** - Raw data with:
+- Username of who posted
+- When they posted it
+- What they said
+- How many likes/retweets
+- Any hashtags they used
 
-### tweets.csv
-Raw scraped data containing:
-- username: Twitter/X username
-- timestamp: Tweet timestamp
-- content: Tweet text content
-- replyCount, retweetCount, likeCount, quoteCount: Engagement metrics
-- mentions: List of mentioned users
-- hashtags: List of hashtags in the tweet
+**tweets_cleaned.parquet** - Clean data with:
+- No duplicate tweets
+- Cleaned up text
+- Ready for analysis
 
-### tweets_cleaned.parquet
-Processed data with:
-- Deduplicated tweets
-- Normalized usernames and content
-- Cleaned Unicode characters
-- Optimized for analysis
+**tfidf_top_features.png** - A chart showing:
+- The most important words people use
+- How often they appear
 
-### tfidf_top_features.png
-Visualization showing:
-- Top 20 most important terms/phrases
-- TF-IDF scores for each feature
-- Bar chart format for easy interpretation
+## How to use:
 
-## Usage Notes
+- Open the CSV file in Excel or Google Sheets
+- The parquet file can be opened with Python
+- The PNG file is just a picture you can view
 
-- These files are examples of what the pipeline produces
-- Actual data will vary based on current Twitter/X content
-- Parquet files can be read using pandas: `pd.read_parquet('tweets_cleaned.parquet')`
-- Analysis results provide insights into stock market discussion patterns
-
-## Privacy Notice
-
-- Sample data has been anonymized
-- No personally identifiable information is included
-- Data is for demonstration purposes only
+That's it!
